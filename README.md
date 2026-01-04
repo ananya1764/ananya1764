@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi 👋 I'm Ananya
 
-<!--
-**ananya1764/ananya1764** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year BTech Computer Science student at MIT-WPU, Pune  
+🐍 Currently learning Python | HTML | CSS  
+💻 Building beginner-friendly projects to strengthen my fundamentals  
 
-Here are some ideas to get you started:
+ 🔧 Skills
+- Python (basics, file handling, small projects)
+- HTML & CSS (basic layouts)
+- Git & GitHub (beginner)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+📂 Projects
+- 🧾 **Expense Tracker (Python)** – track expenses, categories & graphs  
+- 📁 **File Organizer** – organizes files by extension  
+- 🧠 **Python Practice Programs** – logic building & basics  
+
+ 🌱 Currently Learning
+- Object-Oriented Programming in Python
+- Writing cleaner & readable code
+- Improving GitHub documentation
+
+ 🎯 Goals
+- Build a strong coding foundation
+- Do internships by 2nd year
+
+
+
